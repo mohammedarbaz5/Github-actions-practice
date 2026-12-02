@@ -1,0 +1,25 @@
+#Workflows
+name: Hello
+#On tells that when the workflow should run(Give indentation)
+on:
+  workflow_dispatch:
+
+#Jobs tells what the workflow should do,there can be one or more than one jobs,hence we write Jobs
+#Jobs is an object so needs indentation
+jobs:
+  #1st Job(Give indentation)
+  say-hello:
+  #Creates an Ephermeral(lasts temporarily) Container wiht ubuntu running
+    runs-on: ubuntu-latest
+    #That ephemeral container will have steps to execute 
+    steps:
+    - name: Say hello to everyone
+      run: echo "Hello Arbaz Bhai"
+  
+ 
+
+#Steps
+#Should be inside the job
+
+#Actions
+#Should be inside the Steps

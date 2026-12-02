@@ -8,25 +8,25 @@ jobs:
     runs-on: : ubuntu-latest
     steps:
       - name: Clone the Code
-      run: echo "Cloning the Code" 
+        run: echo "Cloning the Code" 
 
 
   build:
     runs-on: fubuntu-latest
     steps:
       - name: Build using Docker
-      run: echo "Building using Docker" 
+        run: echo "Building using Docker" 
       
   test:
     runs-on: ubuntu-latest
     steps:
       - name: Running test cases
-      run: echo "Testing the app" 
+        run: echo "Testing the app" 
 
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Deploying the machine
-      run: echo "Deploying the code" 
+        run: echo "Deploying the code" 
 
   

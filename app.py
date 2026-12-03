@@ -6,6 +6,7 @@ app = Flask(__name__)
 def hello_world():
   return render_template('index.html')
 
+#Server Health Check
 @app.route('/health')
 def health():
   return 'Server is up and running'

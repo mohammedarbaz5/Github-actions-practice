@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v7
       # this step will install the linting tool 
       - name: Install Linter
-        run: pip install ruff
+        run: pip install ruff==0.14.10
       # this step will run the linter
       - name: Check the files for linting
         run: ruff check .
